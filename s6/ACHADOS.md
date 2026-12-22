@@ -16,11 +16,22 @@ Avaliador: Pedro Henrique Almeida Guimarães
 ## Lighthouse (Acessibilidade, Desktop)
 
 - Antes dos consertos: 47
-- Depois do conserto 1:
-- Depois do conserto 2:
-- Depois do conserto 3:
+- Depois do conserto 1: 93
+- Depois do conserto 2: 100
+- Depois do conserto 3: (coloque a nota final)
 
 ## Teste do teclado
 
 - Antes: O foco é visível durante a navegação com Tab, porém não foi possível cadastrar um cliente utilizando apenas o teclado.
 - Depois: Pendente.
+
+## Teste do teclado
+
+- Antes: O foco era visível durante a navegação, porém não era possível cadastrar clientes utilizando apenas o teclado.
+- Depois: Foi possível cadastrar, editar e remover clientes utilizando Tab e Enter.
+
+## Correções realizadas
+
+- Conserto 1: Melhorias na estrutura HTML e na linguagem da interface.
+- Conserto 2: Melhoria do contraste e do foco.
+- Conserto 3: Rótulos nos campos, botões acessíveis, mensagens de status, confirmação de exclusão e gerenciamento do foco.
